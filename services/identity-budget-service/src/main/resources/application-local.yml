@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/${POSTGRES_DB:expenseflow}
+    username: ${POSTGRES_USER:expenseflow}
+    password: ${POSTGRES_PASSWORD:expenseflow_dev}
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false
+    properties:
+      hibernate:
+        default_schema: identity_schema
+        dialect: org.hibernate.dialect.PostgreSQLDialect
